@@ -1,0 +1,12 @@
+spotipy
+python-dotenv
+pandas
+requests
+tqdm
+numpy
+pandas 
+matplot
+seaborn
+faiss-cpu
+scikit-learn
+streamlit 
